@@ -571,8 +571,17 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"){closeAll();
 var CHAT_URL="https://bffsjsdarfvavhmbfzlh.supabase.co/functions/v1/clever-task",CHAT_KEY="sb_publishable_Hy41GSjfke1sdbEAaYUphg_EeqQvAj9";
 var chat=document.getElementById("chat"),ms=document.getElementById("ms"),ci=document.getElementById("ci"),sg=document.getElementById("sg"),hist=[],busy=false;
 function addM(t,c){var d=document.createElement("div");d.className="m "+c;d.textContent=t;ms.appendChild(d);ms.scrollTop=ms.scrollHeight;return d}
-function openChat(){closeAll();chat.classList.add("on");if(!ms.children.length){addM("Hi! I'm Levi's AI assistant. Ask me what Levi builds, see her live work, or how to start a project.","b");["What can you build for me?","Show me your work","How do I start?"].forEach(function(q){var b=document.createElement("button");b.textContent=q;b.onclick=function(){send(q)};sg.appendChild(b)})}setTimeout(function(){ci.focus()},300)}
-function send(q){q=(q||ci.value).trim();if(!q||busy)return;ci.value="";sg.style.display="none";addM(q,"u");hist.push({role:"user",content:q});busy=true;var t=addM("Typing...","b t");
+function openChat(){closeAll();chat.classList.add("on");if(!ms.children.length){addM("Hi! I'm Levi's AI assistant. Ask me what Levi builds, see her live work, or how to start a project.","b");["What can you build for me?","Show me your work","How do I start?","Magkano ang website?"].forEach(function(q){var b=document.createElement("button");b.textContent=q;b.onclick=function(){send(q)};sg.appendChild(b)})}setTimeout(function(){ci.focus()},300)}
+/* ========= PRESYO AT PAANO MAGSIMULA =========
+   Dito nanggagaling ang sagot ng Ask Me sa mga tanong na ito. Dito rin palitan kapag nagbago ang presyo. */
+var ANS_PRICE="Ito ang website packages ni Levi:\n\nComplete Business Website: \u20B19,985\nSeveral pages, online booking o ordering, chat assistant, owner page, at 1-year domain.\n\nSimple Website: from \u20B1499\nOne page, at puwedeng magdagdag ng features.\n\nDigital Invitation: \u20B1500\nMini Game or App: \u20B11,000\n\nSi Levi ang magko-confirm ng final price pagkatapos malaman ang kailangan mo. Pindutin ang Start Your Project para magsimula.";
+var ANS_START="Madali lang:\n\n1. Pindutin ang Start Your Project at sagutan ang maikling form. Mga isang minuto lang.\n2. Kokontakin ka ni Levi para pag-usapan ang pages, final price at target date.\n3. Titingnan mo ang preview at sasabihin kung ano ang babaguhin.\n4. Ila-live ang website mo.\n\nPuwede ring mag-message muna kay Levi sa Messenger.";
+function localAns(q){
+  if(/pahina|clicktogala|click to gala|vip|kita blueprint|plr|mrr|bundle|template|e-?book|monthly|renew/i.test(q))return "";
+  if(/magkano|presyo|\bprices?\b|pricing|\bhow much (is|are|does|do|for|would|will)\b|^how much\W*$|\bhm\b|\brates?\b|\bpackages?\b|\bcosts?\b/i.test(q))return ANS_PRICE;
+  if(/how (do|can|to) (i |we )?(get )?start|paano (po )?(ako |kami )?(mag-?\s?start|mag-?\s?simula|mag-?\s?umpisa)/i.test(q))return ANS_START;
+  return ""}
+function send(q){q=(q||ci.value).trim();if(!q||busy)return;ci.value="";sg.style.display="none";addM(q,"u");hist.push({role:"user",content:q});var la=localAns(q);if(la){hist.push({role:"assistant",content:la});addM(la,"b");return}busy=true;var t=addM("Typing...","b t");
 fetch(CHAT_URL,{method:"POST",headers:{"Content-Type":"application/json",apikey:CHAT_KEY},body:JSON.stringify({messages:hist})})
 .then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){t.remove();var a=d.reply||"Sorry, please try again.";hist.push({role:"assistant",content:a});addM(a,"b")})
 .catch(function(){t.remove();addM("Sorry, I can't answer right now. Please message Levi on Messenger: https://www.messenger.com/t/118441451362301/","b")}).then(function(){busy=false})}
