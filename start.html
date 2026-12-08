@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Start Your Project · Levi Mariano</title>
+<meta name="description" content="Tell me about your business. Takes about one minute.">
+<link rel="icon" href="https://res.cloudinary.com/dqo0bc4u/image/upload/w_64,h_64,c_fill,r_max/v1784271943/Digitera_profile_gif_logo_jd7njm.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://db.onlinewebfonts.com/c/d08bafd725a4cfc309efb5a88e0b63a5?family=basis33" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#05030a;--ink:#f6f1ff;--mute:#a79fba;--gold:#e8c05a;--line:rgba(255,255,255,.14);--glass:rgba(255,255,255,.06);--fld:rgba(255,255,255,.05)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.px{font-family:'basis33','Courier New',monospace}
+a{color:inherit;text-decoration:none}
+.vid{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.vov{position:fixed;inset:0;z-index:0;background:linear-gradient(180deg,rgba(5,3,10,.78),rgba(5,3,10,.9))}
+.vov::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px}
+.wrap{position:relative;z-index:1;max-width:580px;margin:0 auto;padding:22px 18px 56px}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}
+.back{font-size:12px;letter-spacing:.12em;color:var(--mute);transition:color .2s}.back:hover{color:#fff}
+.lg{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.brand{text-align:center;color:var(--gold);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+h1{text-align:center;font-size:clamp(24px,6.5vw,34px);line-height:1.12;margin:12px 0 10px;font-weight:400;letter-spacing:.04em;text-transform:uppercase}
+h1 .px{font-size:1.2em;display:inline-block;line-height:1}
+.lead{text-align:center;color:var(--mute);font-size:14.5px;margin:0 0 24px}
+.bar{height:3px;background:rgba(255,255,255,.12);overflow:hidden;margin-bottom:8px}
+.bar i{display:block;height:100%;width:25%;background:linear-gradient(90deg,#8a6a1e,#f6e27a,#c99a2e);transition:width .5s}
+.stp{font-family:'basis33','Courier New',monospace;font-size:13px;letter-spacing:.1em;color:var(--mute);text-align:right;margin-bottom:6px}
+.panel{display:none;animation:in .5s}.panel.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.card,.nav .b.go,.opt.sel{position:relative}
+.card{background:var(--glass);border:1px solid rgba(255,255,255,.08);padding:22px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.card::before,.b.go::before{content:"";position:absolute;inset:0;padding:1.5px;background:linear-gradient(110deg,#8a6a1e,#f6e27a,#c99a2e,#fff3b0,#8a6a1e);background-size:300% 100%;animation:gold 5s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+@keyframes gold{to{background-position:300% 0}}
+h2{margin:0 0 4px;font-family:'basis33','Courier New',monospace;font-weight:400;font-size:22px;letter-spacing:.06em;text-transform:uppercase}
+.sh{color:var(--mute);font-size:13.5px;margin:0 0 16px}
+label{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin:16px 0 7px;color:#e9e3f7}
+label small{font-weight:400;color:var(--mute);text-transform:none;letter-spacing:0}
+input,textarea,select{width:100%;background:var(--fld);color:var(--ink);border:1px solid var(--line);border-radius:0;padding:14px;font:inherit;font-size:15px;outline:none;transition:border .2s,box-shadow .2s}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.35)}
+input:focus,textarea:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(232,192,90,.15)}
+select option{background:#0b0813;color:#fff}
+textarea{min-height:130px;resize:vertical}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{cursor:pointer;border:1px solid var(--line);background:var(--fld);padding:14px 10px;text-align:center;font-size:13px;transition:.2s;user-select:none}
+.opt:hover{border-color:rgba(232,192,90,.5)}
+.opt svg{display:block;margin:0 auto 6px;color:var(--mute)}
+.opt.sel{border-color:var(--gold);background:rgba(232,192,90,.1)}
+.opt.sel svg{color:var(--gold)}
+.opts .opt:last-child:nth-child(odd){grid-column:span 2}
+.chk{display:flex;flex-wrap:wrap;gap:8px}.chk .opt{padding:8px 14px}
+.nav{display:flex;gap:10px;margin-top:18px}
+.b{flex:1;border:1px solid var(--line);padding:16px;font:inherit;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:#fff;background:var(--glass);backdrop-filter:blur(8px);transition:background .2s}
+.b:hover{background:rgba(255,255,255,.12)}
+.b.go{border-color:transparent}
+.b:disabled{opacity:.6;cursor:wait}
+.alt{text-align:center;font-size:12px;color:var(--mute);margin-top:6px}.lnk{background:none;border:0;padding:0 2px;color:var(--gold);font:inherit;font-size:12px;text-decoration:underline;cursor:pointer}.lnk:hover{color:#fff}
+.err{color:#ff8a98;font-size:13px;margin-top:10px;min-height:18px}
+pre{white-space:pre-wrap;word-break:break-word;background:rgba(0,0,0,.35);border:1px solid var(--line);padding:14px;font:13px/1.55 ui-monospace,Menlo,monospace;max-height:340px;overflow:auto;margin:0 0 8px}
+.ok{text-align:center;color:var(--gold);font-size:13px;min-height:18px;margin-bottom:8px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+input,textarea,select{font-size:16px}.est{border:1px solid rgba(232,192,90,.6);padding:14px;font-size:14px;margin-bottom:4px;white-space:pre-line}.est:empty{display:none}.lnk,.alt{font-size:14px}.lead{color:#d6cfe6;font-size:16px}[hidden]{display:none!important}
+</style></head>
+<body>
+<video class="vid" autoplay muted loop playsinline src="https://res.cloudinary.com/dqo0bc4u/video/upload/v1791505824/Person_opening_eyes_video_portrait_20261009081238_qn4dk1.mp4"></video><div class="vov"></div>
+<div class="wrap">
+  <div class="top"><a class="back px" href="index.html">&larr; BACK TO HOME</a><img class="lg" src="https://res.cloudinary.com/dqo0bc4u/image/upload/v1784271943/Digitera_profile_gif_logo_jd7njm.gif" alt="Digitera Levi"></div>
+  <div class="brand px">Levi Mariano &middot; Digitera Levi</div>
+  <h1>Tell me about your <span class="px">business.</span></h1>
+  <p class="lead">Takes about one minute. No technical details needed.</p>
+
+  <form class="card" id="f" novalidate>
+    <div class="est" id="est"></div>
+    <label for="name">Your name</label><input id="name" autocomplete="name">
+    <label for="brand">Business name</label><input id="brand" autocomplete="organization">
+    <label for="contact">Phone, email or Facebook name</label><input id="contact">
+    <label for="svc">What do you need?</label>
+    <select id="svc"><option>Complete Business Website</option><option>Simple Website</option><option>Sales Page or Funnel</option><option>Booking System</option><option>Digital Invitation</option><option>Mini Game or App</option><option selected>Not sure yet. Please advise me</option></select>
+    <label for="msg">Anything you want to tell me? <small>(optional)</small></label><textarea id="msg" style="min-height:90px"></textarea>
+    <div class="err" id="err" role="alert"></div>
+    <button class="b go" id="sub" type="submit" style="width:100%;padding:19px">Send to Levi</button>
+    <div class="alt" style="margin-top:16px">Prefer to chat? <a class="lnk" href="https://www.messenger.com/t/118441451362301/" target="_blank" rel="noopener">Message me on Messenger</a></div>
+  </form>
+
+  <div class="card" id="done" hidden style="text-align:center"><h2>Thank you. I got your message.</h2><p class="sh" style="margin:8px 0 0;font-size:15px">I will contact you personally to talk about your business and the next steps.</p>
+    <div class="nav" style="margin-top:20px"><a class="b" href="index.html#work">See more samples</a><a class="b" href="https://www.messenger.com/t/118441451362301/" target="_blank" rel="noopener">Open Messenger</a></div></div>
+</div>
+<script>
+var SUPABASE_URL="https://bffsjsdarfvavhmbfzlh.supabase.co";
+var SUPABASE_ANON_KEY="sb_publishable_Hy41GSjfke1sdbEAaYUphg_EeqQvAj9";
+function hd(){var h={"Content-Type":"application/json",apikey:SUPABASE_ANON_KEY,Prefer:"return=minimal"};if(SUPABASE_ANON_KEY.indexOf("eyJ")===0)h.Authorization="Bearer "+SUPABASE_ANON_KEY;return h}
+function $(i){return document.getElementById(i)}
+function v(i){return $(i).value.trim()}
+var q=new URLSearchParams(location.search),est=+q.get("est")||0,items=(q.get("items")||"").slice(0,400);
+var M={business:0,website:1,invitation:4,app:5};
+if(M.hasOwnProperty(q.get("svc")))$("svc").selectedIndex=M[q.get("svc")];
+var estT=est?"Your estimate: \u20B1"+est.toLocaleString("en-PH")+(items?"\nAdd-ons: "+items:""):"";
+$("est").textContent=estT;
+$("f").addEventListener("submit",function(e){e.preventDefault();
+  var er=$("err"),b=$("sub");
+  if(!v("name")||!v("contact")){er.textContent="Please add your name and how I can reach you.";$(v("name")?"contact":"name").focus();return}
+  er.textContent="";b.disabled=true;b.textContent="Sending...";
+  var brief=["QUICK INQUIRY","Name: "+v("name"),"Business: "+(v("brand")||"-"),"Contact: "+v("contact"),"Needs: "+$("svc").value,"Message: "+(v("msg")||"-"),estT].join("\n").trim();
+  fetch(SUPABASE_URL+"/rest/v1/client_briefs",{method:"POST",headers:hd(),body:JSON.stringify({name:v("name"),brand:v("brand"),contact:v("contact"),service:$("svc").value,deadline:"To discuss",budget:est?"\u20B1"+est.toLocaleString("en-PH")+" (estimate)":"To discuss",brief:brief})})
+  .then(function(r){if(!r.ok)throw r.status;$("f").hidden=true;$("done").hidden=false;scrollTo(0,0)})
+  .catch(function(){b.disabled=false;b.textContent="Send to Levi";er.textContent="Your message was not sent. Please try again, or message me on Messenger below."})
+});
+</script>
+</body>
+</html>
