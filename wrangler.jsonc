@@ -1,0 +1,11 @@
+{
+  // Cloudflare Workers config for the Digitera Levi portfolio (static site, no server code).
+  // Cloudflare serves the files in this folder as-is. Custom domain is added in the dashboard
+  // (Settings > Domains & Routes), not here.
+  "name": "digiteralevisystem",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "none"
+  }
+}

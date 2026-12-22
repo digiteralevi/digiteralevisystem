@@ -1,0 +1,9 @@
+# Not uploaded to Cloudflare (only the site files are needed).
+.git
+.github
+.gitignore
+.wrangler
+node_modules
+README.md
+wrangler.jsonc
+.assetsignore
